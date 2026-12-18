@@ -1,0 +1,10 @@
+123456
+password
+admin
+msfadmin
+root
+senha123
+12345678
+qwerty
+teste123
+backup123

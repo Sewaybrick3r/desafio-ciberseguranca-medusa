@@ -1,0 +1,10 @@
+admin
+administrator
+root
+msfadmin
+user
+user1
+guest
+teste
+backup
+service
